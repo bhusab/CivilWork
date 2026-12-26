@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 640" fill="none" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="secGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94a3b8" stroke-width="0.6" stroke-opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="640" fill="#f8fafc"/>
+  <rect width="1440" height="640" fill="url(#secGrid)"/>
+  <!-- Faint Architectural Compass & Structural Arch -->
+  <circle cx="1220" cy="140" r="210" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="8 8"/>
+  <circle cx="1220" cy="140" r="145" stroke="#cbd5e1" stroke-width="0.9"/>
+  <path d="M -40 520 Q 320 340 720 480 T 1500 390" stroke="#cbd5e1" stroke-width="1.5" fill="none"/>
+  <path d="M -40 560 Q 320 380 720 520 T 1500 430" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6" fill="none"/>
+  <!-- Faint Factory Elevation Silhouette -->
+  <g stroke="#cbd5e1" stroke-width="1.4" fill="none">
+    <polygon points="80,580 80,430 220,375 360,430 360,580"/>
+    <line x1="150" y1="402" x2="150" y2="580"/>
+    <line x1="220" y1="375" x2="220" y2="580"/>
+    <line x1="290" y1="402" x2="290" y2="580"/>
+  </g>
+</svg>
